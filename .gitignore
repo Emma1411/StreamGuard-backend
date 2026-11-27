@@ -1,0 +1,39 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# ML artifacts
+ml/artifacts/*
+!ml/artifacts/.gitkeep
+
+# Simulator ground truth
+simulator/ground_truth/*
+!simulator/ground_truth/.gitkeep
+
+# Data
+data/*
+!data/.gitkeep
+
+# Benchmark results
+benchmarks/results/*
+!benchmarks/results/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Coverage
+.coverage
+htmlcov/
+.pytest_cache/

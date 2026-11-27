@@ -1,0 +1,14 @@
+{
+  "type": "record",
+  "name": "Profile",
+  "namespace": "ca.streamguard",
+  "fields": [
+    {"name": "account_id", "type": "string"},
+    {"name": "n", "type": "long"},
+    {"name": "mean", "type": "double"},
+    {"name": "std", "type": "double"},
+    {"name": "last_event_time", "type": ["null", {"type": "long", "logicalType": "timestamp-millis"}], "default": null},
+    {"name": "alerts_count", "type": "long", "default": 0},
+    {"name": "updated_at", "type": {"type": "long", "logicalType": "timestamp-millis"}}
+  ]
+}

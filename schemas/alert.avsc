@@ -1,0 +1,23 @@
+{
+  "type": "record",
+  "name": "Alert",
+  "namespace": "ca.streamguard",
+  "fields": [
+    {"name": "alert_id", "type": "string"},
+    {"name": "transaction_id", "type": "string"},
+    {"name": "account_id", "type": "string"},
+    {
+      "name": "rule",
+      "type": {
+        "type": "enum",
+        "name": "Rule",
+        "symbols": ["VELOCITY", "AMOUNT_OUTLIER", "IMPOSSIBLE_TRAVEL", "CARD_TESTING", "ML_SCORE"]
+      }
+    },
+    {"name": "score", "type": "double"},
+    {"name": "reason", "type": "string"},
+    {"name": "event_time", "type": {"type": "long", "logicalType": "timestamp-millis"}},
+    {"name": "produced_at", "type": {"type": "long", "logicalType": "timestamp-millis"}},
+    {"name": "detected_at", "type": {"type": "long", "logicalType": "timestamp-millis"}}
+  ]
+}
