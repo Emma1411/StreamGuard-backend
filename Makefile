@@ -32,3 +32,9 @@ build:
 # Redemarrer les services
 restart:
 	docker compose restart
+
+schemas:
+	python -m core.repositories.schema_registry
+
+smoke:
+	python -m scripts.smoke_test
