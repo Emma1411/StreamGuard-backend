@@ -1,0 +1,26 @@
+
+global:
+  scrape_interval: 5s
+  evaluation_interval: 5s
+
+scrape_configs:
+  # Applications Docker : découverte DNS des conteneurs
+  - job_name: apps
+    dns_sd_configs:
+      - names: [validator]
+        type: A
+        port: 9101
+      - names: [detector]
+        type: A
+        port: 9102
+      - names: [sink]
+        type: A
+        port: 9103
+      - names: [metrics]
+        type: A
+        port: 9108
+
+  # Kafka exporter
+  - job_name: kafka
+    static_configs:
+      - targets: ["kafka-exporter:9308"]

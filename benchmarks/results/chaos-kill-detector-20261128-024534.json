@@ -1,0 +1,24 @@
+{
+  "test": "kill-detector",
+  "at": "2026-11-28T07:45:34.852513+00:00",
+  "injected": {
+    "sent": 89999,
+    "seconds": 30.0,
+    "producer_msg_s": 2999,
+    "undelivered": 0
+  },
+  "validator_lag": 0,
+  "baseline_lag": 6,
+  "recovery_lag": 6,
+  "alerts_baseline": 212,
+  "alerts_after_kill": 212,
+  "duplicates_baseline": 0,
+  "duplicates_after_kill": 0,
+  "missing_after_kill": 0,
+  "extra_after_kill": 0,
+  "committed_records": 212,
+  "uncommitted_records": 229,
+  "aborted_records_hidden_by_read_committed": 17,
+  "recovery_seconds": 46.87,
+  "passed": true
+}

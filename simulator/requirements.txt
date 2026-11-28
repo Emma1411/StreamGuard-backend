@@ -1,1 +1,2 @@
+-r ../core/requirements.txt
 numpy==2.1.3

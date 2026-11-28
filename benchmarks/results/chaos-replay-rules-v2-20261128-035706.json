@@ -1,0 +1,29 @@
+{
+  "test": "replay-rules-v2",
+  "at": "2026-11-28T08:57:06.367504+00:00",
+  "alerts_v1": 212,
+  "alerts_v2": 364,
+  "common": 121,
+  "only_v1": 91,
+  "only_v2": 243,
+  "by_rule_v1": {
+    "CARD_TESTING": 35,
+    "AMOUNT_OUTLIER": 43,
+    "VELOCITY": 91,
+    "IMPOSSIBLE_TRAVEL": 43
+  },
+  "by_rule_v2": {
+    "CARD_TESTING": 35,
+    "AMOUNT_OUTLIER": 43,
+    "VELOCITY": 243,
+    "IMPOSSIBLE_TRAVEL": 43
+  },
+  "only_v1_by_rule": {
+    "VELOCITY": 91
+  },
+  "only_v2_by_rule": {
+    "VELOCITY": 243
+  },
+  "rules_changed": "velocity.max_tx 5 -> 4 ; amount_outlier.sigma 4.0 -> 3.0",
+  "passed": true
+}

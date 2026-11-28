@@ -1,0 +1,14 @@
+velocity: { max_tx: 4, window_seconds: 60 }
+amount_outlier: { sigma: 3.0, min_history: 20, min_amount: 100, min_log_std: 0.1 }
+impossible_travel: { max_speed_kmh: 900, min_distance_km: 100 }
+card_testing: { micro_amount_max: 5, min_micro_count: 3, window_seconds: 300, big_amount_min: 100 }
+
+ml_score:
+  enabled: false
+  model_path: ml/artifacts/model.json
+
+runtime:
+  grace_seconds: 30
+  commit_interval_seconds: 0.5
+  profile_every_n: 20
+  stats_log_interval_seconds: 5

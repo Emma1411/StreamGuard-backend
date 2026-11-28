@@ -1,0 +1,4 @@
+max_future_minutes: 5
+dedup_ttl_minutes: 10
+commit_interval_seconds: 0.5
+stats_log_interval_seconds: 5

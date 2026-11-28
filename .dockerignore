@@ -1,0 +1,12 @@
+.git
+.venv
+.idea
+.state
+data
+__pycache__
+*.pyc
+simulator/ground_truth
+ml/artifacts
+benchmarks/results
+node_modules
+dashboard

@@ -1,0 +1,14 @@
+{
+  "test": "schema-evolution",
+  "at": "2026-11-28T08:03:12.660159+00:00",
+  "v2_compatible": true,
+  "breaking_rejected": true,
+  "sent_v2": 1000,
+  "valid": 1000,
+  "dlq": 0,
+  "subject_versions": [
+    1,
+    2
+  ],
+  "passed": true
+}

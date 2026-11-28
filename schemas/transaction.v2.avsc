@@ -1,0 +1,19 @@
+{
+  "type": "record",
+  "name": "Transaction",
+  "namespace": "ca.streamguard",
+  "fields": [
+    {"name": "transaction_id", "type": "string"},
+    {"name": "account_id", "type": "string"},
+    {"name": "amount", "type": {"type": "bytes", "logicalType": "decimal", "precision": 12, "scale": 2}},
+    {"name": "merchant_id", "type": "string"},
+    {"name": "merchant_category", "type": "string"},
+    {"name": "home_lat", "type": "double"},
+    {"name": "home_lon", "type": "double"},
+    {"name": "merchant_lat", "type": "double"},
+    {"name": "merchant_lon", "type": "double"},
+    {"name": "event_time", "type": {"type": "long", "logicalType": "timestamp-millis"}},
+    {"name": "produced_at", "type": {"type": "long", "logicalType": "timestamp-millis"}},
+    {"name": "device_id", "type": ["null", "string"], "default": null}
+  ]
+}

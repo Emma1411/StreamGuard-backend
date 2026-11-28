@@ -1,0 +1,25 @@
+defaults:
+  rate: 5000
+  partitions: 6
+  validators: 2
+  detectors: 1
+  linger_ms: 10
+  batch_size: 65536
+  duration_seconds: 300
+  warmup_seconds: 30
+  repetitions: 3
+  startup_wait_seconds: 40
+  accounts: 400000
+
+# un seul facteur varie à la fois par rapport aux valeurs par défaut
+configs:
+  - {name: rate-1000, rate: 1000}
+  - {name: rate-5000}
+  - {name: rate-10000, rate: 10000}
+  - {name: part-3, partitions: 3}
+  - {name: part-12, partitions: 12}
+  - {name: det-2, detectors: 2}
+  - {name: det-3, detectors: 3}
+  - {name: linger-0, linger_ms: 0}
+  - {name: linger-50, linger_ms: 50}
+  - {name: batch-16k, batch_size: 16384}

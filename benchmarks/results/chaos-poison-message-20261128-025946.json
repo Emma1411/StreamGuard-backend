@@ -1,0 +1,12 @@
+{
+  "test": "poison-message",
+  "at": "2026-11-28T07:59:46.343530+00:00",
+  "valid": 2000,
+  "valid_unique": 2000,
+  "dlq": 3,
+  "dlq_reasons": [
+    "SCHEMA_ERROR"
+  ],
+  "dlq_payload_unchanged": true,
+  "passed": true
+}
