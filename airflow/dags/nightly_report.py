@@ -20,7 +20,7 @@ GT_DIR = Path(os.getenv("SG_GT_DIR", "/opt/airflow/ground_truth"))
 JOB = "/opt/airflow/dags/jobs/report_job.py"
 
 # date traitée : celle du run planifié, ou report_date passé en paramètre (déclenchement manuel)
-REPORT_DATE = "{{ dag_run.conf.get('report_date', ds) }}"
+REPORT_DATE = "{{ (dag_run.conf or {}).get('report_date', ds) }}"
 
 MAX_DLQ_RATE = float(os.getenv("MAX_DLQ_RATE", "0.01"))
 MAX_LAG = int(os.getenv("MAX_LAG", "50000"))

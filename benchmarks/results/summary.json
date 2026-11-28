@@ -1,0 +1,37 @@
+{
+  "machine": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+    "cpu_count_logical": 8,
+    "ram_gb": 16.5,
+    "python": "3.14.0",
+    "note": "le d\u00e9bit d\u00e9pend de cette machine ; Kafka, les apps et le simulateur partagent les m\u00eames c\u0153urs"
+  },
+  "configs": {
+    "rate-1000": {
+      "repetitions": 1,
+      "config": {
+        "rate": 1000,
+        "partitions": 6,
+        "validators": 2,
+        "detectors": 1,
+        "linger_ms": 10,
+        "batch_size": 65536,
+        "duration_seconds": 60,
+        "warmup_seconds": 10,
+        "repetitions": 3,
+        "startup_wait_seconds": 40,
+        "accounts": 400000,
+        "name": "rate-1000"
+      },
+      "producteur msg/s": 1000,
+      "validator msg/s": 998.0461958572549,
+      "detector msg/s": 1015.8396302363701,
+      "p50 ms": 442.0,
+      "p95 ms": 526.0,
+      "p99 ms": 564.0,
+      "lag max detector": 999,
+      "CPU detector %": 15.4
+    }
+  }
+}

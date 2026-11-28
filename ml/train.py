@@ -96,6 +96,9 @@ def main() -> None:
     pred = (s_te >= threshold).astype(int)
     metrics = {
         "rows": n,
+        "test_start_index": i_val,
+        "test_rows": int(n - i_val),
+        "test_frauds": int(y_te.sum()),
         "fraud_rate_test": float(y_te.mean()),
         "pr_auc_test": float(average_precision_score(y_te, s_te)),
         "threshold": threshold,

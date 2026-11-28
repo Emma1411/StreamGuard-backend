@@ -160,3 +160,20 @@ compare-v1-v2:
 
 check-api:
 	$(PY) -m scripts.api_check
+
+ML_COMPOSE = docker compose -f docker-compose.yml -f docker-compose.ml.yml
+
+up-ml:
+	$(ML_COMPOSE) --profile apps up -d --build
+
+replay-full:
+	$(PY) -m simulator.replay data/fraudTrain_sorted.csv --speed max --rate 2000
+
+eval-ml:
+	$(PY) -m eval.evaluate_ml data/fraudTrain_sorted.csv
+
+ml-memory:
+	$(PY) -m scripts.ml_parity_check data/fraudTrain_sorted.csv
+
+wait-detector:
+	$(PY) -c "from core.repositories.lag import LagProbe, wait_drained; p = LagProbe('sg-detector', 'transactions.valid'); wait_drained(p, 24, timeout_s=1800); p.close()"

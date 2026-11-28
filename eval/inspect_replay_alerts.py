@@ -3,7 +3,6 @@ import json
 import re
 from collections import Counter
 from datetime import datetime, timedelta, timezone
-from pathlib import Path
 
 from eval.evaluate import load_alerts
 from eval.evaluate_replay import find_gt

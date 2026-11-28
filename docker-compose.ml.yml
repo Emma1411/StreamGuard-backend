@@ -1,0 +1,4 @@
+services:
+  detector:
+    environment:
+      RULES_FILE: /app/detector/config/rules.ml.yaml
