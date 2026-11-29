@@ -1,0 +1,57 @@
+{
+  "config": {
+    "rate": 1000,
+    "partitions": 6,
+    "validators": 2,
+    "detectors": 1,
+    "linger_ms": 10,
+    "batch_size": 65536,
+    "duration_seconds": 120,
+    "warmup_seconds": 20,
+    "repetitions": 3,
+    "startup_wait_seconds": 40,
+    "accounts": 400000,
+    "name": "rate-1000"
+  },
+  "repetition": 2,
+  "machine": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+    "cpu_count_logical": 8,
+    "ram_gb": 16.5,
+    "python": "3.14.0",
+    "note": "le d\u00e9bit d\u00e9pend de cette machine ; Kafka, les apps et le simulateur partagent les m\u00eames c\u0153urs"
+  },
+  "producer": {
+    "sent": 119999,
+    "seconds": 120.0,
+    "producer_msg_s": 1000,
+    "undelivered": 0
+  },
+  "validator_msg_s": 0.0,
+  "detector_msg_s": 0.0,
+  "lag_max_validator": 118687,
+  "lag_max_detector": 119847,
+  "alert_latency_ms": {
+    "n": 49,
+    "p50": 388.0,
+    "p95": 630.0,
+    "p99": 717.0
+  },
+  "alert_duplicates": 0,
+  "cpu": {
+    "validator": {
+      "mean_pct": 37.7,
+      "max_pct": 51.7
+    },
+    "detector": {
+      "mean_pct": 16.8,
+      "max_pct": 26.1
+    },
+    "kafka": {
+      "mean_pct": 141.0,
+      "max_pct": 344.6
+    }
+  },
+  "caveat": "offsets du detector : incluent les marqueurs de transaction (de l'ordre de 1 % \u00e0 1 000 msg/s)"
+}

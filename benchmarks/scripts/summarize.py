@@ -5,9 +5,14 @@ from collections import defaultdict
 from chaos.common import RESULTS_DIR
 
 COLUMNS = [
+    ("partitions", lambda r: r["config"]["partitions"]),
+    ("validators", lambda r: r["config"]["validators"]),
+    ("detectors", lambda r: r["config"]["detectors"]),
+    ("cible msg/s", lambda r: r["config"]["rate"]),
     ("producteur msg/s", lambda r: r["producer"]["producer_msg_s"]),
     ("validator msg/s", lambda r: r["validator_msg_s"]),
     ("detector msg/s", lambda r: r["detector_msg_s"]),
+    ("alertes (n)", lambda r: r["alert_latency_ms"]["n"]),
     ("p50 ms", lambda r: r["alert_latency_ms"]["p50"]),
     ("p95 ms", lambda r: r["alert_latency_ms"]["p95"]),
     ("p99 ms", lambda r: r["alert_latency_ms"]["p99"]),
